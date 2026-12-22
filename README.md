@@ -62,3 +62,4 @@ Set the low cut on every reverb bus before you audition a single preset. It clea
 Lexicon and PCM Native Reverb are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Plugin behavior and available algorithms depend on the installed version.
 
 <!-- m:aa96acf8bc -->
+
